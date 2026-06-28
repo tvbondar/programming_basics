@@ -1,0 +1,3 @@
+﻿  seminarstructurrs.cpp
+C:\Users\User\Documents\projects\seminarstructurrs\seminarstructurrs.cpp(31,12): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  seminarstructurrs.vcxproj -> C:\Users\User\Documents\projects\seminarstructurrs\x64\Debug\seminarstructurrs.exe

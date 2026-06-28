@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Documents\\projects\\fghjkl\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{31C181A5-C1CE-45A8-93C3-FC09A62966C8}|fghjkl\\fghjkl.vcxproj|C:\\Users\\User\\Documents\\projects\\fghjkl\\fghjkl\\fghjkl.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{31C181A5-C1CE-45A8-93C3-FC09A62966C8}|fghjkl\\fghjkl.vcxproj|solutionrelative:fghjkl\\fghjkl.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "fghjkl.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\projects\\fghjkl\\fghjkl\\fghjkl.cpp",
+              "RelativeDocumentMoniker": "fghjkl\\fghjkl.cpp",
+              "ToolTip": "C:\\Users\\User\\Documents\\projects\\fghjkl\\fghjkl\\fghjkl.cpp*",
+              "RelativeToolTip": "fghjkl\\fghjkl.cpp*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-09-22T17:25:50.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

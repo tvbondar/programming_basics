@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\projects\\seminarstructurrs\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9CFEC4FB-581F-454A-8806-D4A20F3A3242}|seminarstructurrs.vcxproj|C:\\Users\\Admin\\Desktop\\projects\\seminarstructurrs\\seminarstructurrs.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9CFEC4FB-581F-454A-8806-D4A20F3A3242}|seminarstructurrs.vcxproj|solutionrelative:seminarstructurrs.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "seminarstructurrs.cpp",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\projects\\seminarstructurrs\\seminarstructurrs.cpp",
+              "RelativeDocumentMoniker": "seminarstructurrs.cpp",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\projects\\seminarstructurrs\\seminarstructurrs.cpp",
+              "RelativeToolTip": "seminarstructurrs.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-11-20T14:40:40.475Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
